@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+<style>
+text {fill:#182722} .serif {font-family:Georgia,'Noto Serif',serif} .sans {font-family:Arial,'Noto Sans',sans-serif}
+.head {font-weight:700} .meta {font-family:Arial,sans-serif;font-size:13px;letter-spacing:.2px} .section {font-family:Arial,sans-serif;font-size:14px;font-weight:700;letter-spacing:2px;fill:#a33e2d}
+</style><rect width="1024" height="1024" fill="#f3efdf"/><rect x="22" y="22" width="980" height="980" fill="none" stroke="#182722"/>
+<text x="44" y="53" font-size="13" class="section">THE WORLD / IN ONE IMAGE</text>
+<text x="770" y="53" font-size="13" class="sans head">SUNDAY EDITION • UTC</text>
+<text x="42" y="123" font-size="76" class="serif head">The Daily Frame</text>
+<path d="M44 143H980" stroke="#182722" stroke-width="4"/>
+<text x="44" y="175" font-size="24" class="sans head">SUNDAY 6 DECEMBER 2026</text>
+<text x="787" y="174" font-size="15" class="sans head">FIVE STORIES • 01</text>
+<path d="M44 191H980" stroke="#182722" stroke-width="1"/>
+<text x="44" y="222" font-size="14" class="section">01 / UNITED STATES</text>
+<text x="42" y="281" font-size="57" class="serif head">Hasan executed</text>
+<text x="42" y="343" font-size="57" class="serif head">at Fort Hood</text>
+<text x="44" y="382" font-size="21" class="sans">Nidal Hasan was killed by firing squad Saturday;</text>
+<text x="44" y="410" font-size="21" class="sans">first US military execution in decades. He killed</text>
+<text x="44" y="438" font-size="21" class="sans">13 people at Fort Hood in 2009.</text>
+<text x="44" y="479" font-size="13" class="meta">SOURCE: SUPPLIED NEWS BRIEF • 6 DECEMBER 2026</text>
+<g transform="translate(702 213)"><rect width="278" height="240" fill="#d8ddcc"/>
+<circle cx="214" cy="51" r="25" fill="#bc7155"/>
+<path d="M0 169L64 152 115 162 178 146 278 163V240H0Z" fill="#a8b4a0"/>
+<path d="M19 165H260V211H19Z M42 146H236V167H42Z" fill="#334a40"/>
+<path d="M34 145L139 111 244 145Z" fill="#182722"/>
+<path d="M129 167H149V211H129Z" fill="#d8ddcc"/>
+<path d="M53 175V188M82 175V188M196 175V188M225 175V188" stroke="#d8ddcc" stroke-width="9"/>
+<path d="M139 110V28" stroke="#182722" stroke-width="3"/>
+<path d="M141 29H186V53H141Z" fill="#a33e2d"/>
+<path d="M0 223H278" stroke="#182722"/>
+</g>
+<text x="702" y="475" font-size="12" class="meta">FORT HOOD, TEXAS / ILLUSTRATION</text>
+<path d="M44 496H980" stroke="#182722" stroke-width="3"/>
+<path d="M512 518L512 932" stroke="#182722" stroke-width="1"/>
+<path d="M44 716H980" stroke="#182722" stroke-width="1"/>
+<text x="44" y="526" font-size="14" class="section">02 / CHINA</text>
+<text x="44" y="569" font-size="32" class="serif head">Tunnel fire kills 26</text>
+<text x="44" y="605" font-size="32" class="serif head">in Fujian</text>
+<text x="44" y="652" font-size="18" class="sans">A truck fire trapped people inside</text>
+<text x="44" y="676" font-size="18" class="sans">an expressway tunnel in the province.</text>
+<text x="44" y="707" font-size="12" class="meta">SOURCE: SUPPLIED NEWS BRIEF • 6 DECEMBER 2026</text>
+<g transform="translate(416 528)" fill="none" stroke="#a33e2d" stroke-width="3"><path d="M0 32V16A22 22 0 0 1 44 16V32M9 32V17A13 13 0 0 1 35 17V32"/><path d="M20 34V24M20 18V12"/></g>
+<text x="540" y="526" font-size="14" class="section">03 / PAKISTAN</text>
+<text x="540" y="569" font-size="32" class="serif head">Eight hostages die</text>
+<text x="540" y="605" font-size="32" class="serif head">in mine attack</text>
+<text x="540" y="652" font-size="18" class="sans">Militants attacked Reko Diq in Balochistan;</text>
+<text x="540" y="676" font-size="18" class="sans">all seven gunmen were killed.</text>
+<text x="540" y="707" font-size="12" class="meta">SOURCE: SUPPLIED NEWS BRIEF • 6 DECEMBER 2026</text>
+<g transform="translate(914 528)" fill="none" stroke="#a33e2d" stroke-width="3"><path d="M0 32L13 8 29 23 40 3 49 32ZM0 38H49"/></g>
+<text x="44" y="749" font-size="14" class="section">04 / UKRAINE</text>
+<text x="44" y="792" font-size="32" class="serif head">Russian attacks</text>
+<text x="44" y="828" font-size="32" class="serif head">kill at least 12</text>
+<text x="44" y="875" font-size="18" class="sans">Strikes hit Kyiv, the Kaniv hydroelectric</text>
+<text x="44" y="899" font-size="18" class="sans">dam and Zaporizhzhia.</text>
+<text x="44" y="930" font-size="12" class="meta">SOURCE: SUPPLIED NEWS BRIEF • 6 DECEMBER 2026</text>
+<g transform="translate(416 750)" fill="none" stroke="#a33e2d" stroke-width="3"><path d="M0 12H45M7 12V32M20 12V32M33 12V32M0 38Q7 32 15 38T30 38T45 38"/></g>
+<text x="540" y="749" font-size="14" class="section">05 / MARKETS</text>
+<text x="540" y="792" font-size="32" class="serif head">Bitcoin falls</text>
+<text x="540" y="828" font-size="32" class="serif head">below $41,000</text>
+<text x="540" y="875" font-size="18" class="sans">Its value halved in a month amid fears</text>
+<text x="540" y="899" font-size="18" class="sans">over encryption and quantum computing.</text>
+<text x="540" y="930" font-size="12" class="meta">SOURCE: SUPPLIED NEWS BRIEF • 6 DECEMBER 2026</text>
+<g transform="translate(914 750)" fill="none" stroke="#a33e2d" stroke-width="3"><path d="M0 2L14 12 24 8 43 31M30 31H43V18"/></g>
+<path d="M44 952H980" stroke="#182722" stroke-width="3"/>
+<text x="44" y="979" font-size="13" class="sans head">TODAY’S NEWS, AT A GLANCE</text>
+<text x="594" y="979" font-size="13" class="sans">Reported 6 December • Events may precede publication</text>
+</svg>
